@@ -1,0 +1,32 @@
+{
+	"folders": [
+		{
+			"name": "digital-henvisning",
+			"path": "."
+		},
+		{
+			"name": "Bakgrunn (Digital-Forstelinje)",
+			"path": "../Digital-Forstelinje/background"
+		},
+		{
+			"name": "Skills og data (Digital-Forstelinje)",
+			"path": "../Digital-Forstelinje/.llm"
+		},
+		{
+			"name": "Agenter og skills (architecture-by-ai)",
+			"path": "../architecture-by-ai/.claude"
+		}
+	],
+	"settings": {
+		"search.exclude": {
+			"**/input/**": true,
+			"**/images/**": true,
+			"**/__pycache__/**": true,
+			"**/*.html": true
+		},
+		"files.watcherExclude": {
+			"**/input/**": true,
+			"**/images/**": true
+		}
+	}
+}

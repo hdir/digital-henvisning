@@ -1,0 +1,933 @@
+
+<!doctype html>
+<html lang="nb" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Arbeidsdokumentasjon for utredningen av digital henvisning">
+      
+      
+      
+      
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.22">
+    
+    
+      
+        <title>Kildeoversikt - Digital henvisning</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.84d31ad4.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#kilder-for-utredning-av-digital-henvisning" class="md-skip">
+          Gå til innhold
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="." title="Digital henvisning" class="md-header__button md-logo" aria-label="Digital henvisning" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Digital henvisning
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Kildeoversikt
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="black" data-md-color-accent="red"  aria-label="Bytt til mørk modus"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Bytt til mørk modus" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="red"  aria-label="Bytt til lys modus"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Bytt til lys modus" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Søk" placeholder="Søk" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Søk">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Del" aria-label="Del" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Nullstill" aria-label="Nullstill" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Starter søk
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasjon" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="Digital henvisning" class="md-nav__button md-logo" aria-label="Digital henvisning" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Digital henvisning
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Forside
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Kildeoversikt
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="kilder.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    Kildeoversikt
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Innholdsliste">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Innholdsliste
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#slik-brukes-oversikten" class="md-nav__link">
+    <span class="md-ellipsis">
+      Slik brukes oversikten
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-oppdrag-og-formelle-fringer" class="md-nav__link">
+    <span class="md-ellipsis">
+      A. Oppdrag og formelle føringer
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A. Oppdrag og formelle føringer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a1-sentralt-oppdrag-mitt-sykehusvalg" class="md-nav__link">
+    <span class="md-ellipsis">
+      A1. Sentralt oppdrag: Mitt sykehusvalg
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a2-relaterte-oppdrag-ikke-direkte-relevante-for-digital-henvisning" class="md-nav__link">
+    <span class="md-ellipsis">
+      A2. Relaterte oppdrag (ikke direkte relevante for digital henvisning)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b-politikk-strategi-og-veikart" class="md-nav__link">
+    <span class="md-ellipsis">
+      B. Politikk, strategi og veikart
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#c-arkitektur-samhandlingslsninger-og-kapabiliteter" class="md-nav__link">
+    <span class="md-ellipsis">
+      C. Arkitektur, samhandlingsløsninger og kapabiliteter
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d-innspill-erfaringer-med-digitalisering-av-samhandling" class="md-nav__link">
+    <span class="md-ellipsis">
+      D. Innspill: erfaringer med digitalisering av samhandling
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hull-i-kildegrunnlaget" class="md-nav__link">
+    <span class="md-ellipsis">
+      Hull i kildegrunnlaget
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lokalt-arkiv-for-henvisningspraksis-og-prioritering" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lokalt arkiv for henvisningspraksis og prioritering
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Innholdsliste">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Innholdsliste
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#slik-brukes-oversikten" class="md-nav__link">
+    <span class="md-ellipsis">
+      Slik brukes oversikten
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#a-oppdrag-og-formelle-fringer" class="md-nav__link">
+    <span class="md-ellipsis">
+      A. Oppdrag og formelle føringer
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A. Oppdrag og formelle føringer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a1-sentralt-oppdrag-mitt-sykehusvalg" class="md-nav__link">
+    <span class="md-ellipsis">
+      A1. Sentralt oppdrag: Mitt sykehusvalg
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#a2-relaterte-oppdrag-ikke-direkte-relevante-for-digital-henvisning" class="md-nav__link">
+    <span class="md-ellipsis">
+      A2. Relaterte oppdrag (ikke direkte relevante for digital henvisning)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#b-politikk-strategi-og-veikart" class="md-nav__link">
+    <span class="md-ellipsis">
+      B. Politikk, strategi og veikart
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#c-arkitektur-samhandlingslsninger-og-kapabiliteter" class="md-nav__link">
+    <span class="md-ellipsis">
+      C. Arkitektur, samhandlingsløsninger og kapabiliteter
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#d-innspill-erfaringer-med-digitalisering-av-samhandling" class="md-nav__link">
+    <span class="md-ellipsis">
+      D. Innspill: erfaringer med digitalisering av samhandling
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#hull-i-kildegrunnlaget" class="md-nav__link">
+    <span class="md-ellipsis">
+      Hull i kildegrunnlaget
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lokalt-arkiv-for-henvisningspraksis-og-prioritering" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lokalt arkiv for henvisningspraksis og prioritering
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="kilder-for-utredning-av-digital-henvisning">Kilder for utredning av digital henvisning</h1>
+<p>Oversikten viser de mest relevante kildene i bakgrunnsmaterialet til Digital førstelinje for arbeidet med å utrede <strong>digital henvisning</strong>. Den er et utgangspunkt for analyser og modeller i dette repoet og erstatter ikke primærkildene.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kilderepo</td>
+<td><a href="https://github.com/hdir/Digital-Forstelinje">hdir/Digital-Forstelinje</a> (<code>background/</code>)</td>
+</tr>
+<tr>
+<td>Kildegrunnlag låst til</td>
+<td>commit <code>e359f74</code> (2026-12-17)</td>
+</tr>
+<tr>
+<td>Lokal plassering</td>
+<td><code>../Digital-Forstelinje/background/</code> (relativt til roten av dette repoet)</td>
+</tr>
+<tr>
+<td>Utvalg</td>
+<td>Markdown-versjoner av dokumentene. Treff på «henvisning», «sykehusvalg» og «behandlingssted» er brukt som første filter, deretter faglig vurdering.</td>
+</tr>
+<tr>
+<td>Avgrensning</td>
+<td>Oversikten tar med kilder som er direkte relevante for digital henvisning. Det sentrale oppdraget er <strong>Mitt sykehusvalg</strong> (A1). Oppdrag om henvisningspraksis og henvisningsrett står som relaterte oppdrag (A2). Begrepslister, innsiktsrapporter og avledede analyser er utelatt, med unntak av Legeforeningens innspill (D).</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Om lenkene:</strong> Lenkene er relative og forutsetter at <code>Digital-Forstelinje</code> er klonet i samme mappe som <code>digital-henvisning</code>. «Linje» viser til linjenummer ved låst commit og er ment som en hjelp til å finne avsnittet i store dokumenter. Avsnittsoverskriften er den stabile referansen.</p>
+<p><strong>Kolonnen «ID / nivå»</strong> viser <code>id</code> og <code>normative_level</code> fra YAML-hodet i kildedokumentet. Dokumenter uten metadata er merket «ingen metadata».</p>
+<h2 id="slik-brukes-oversikten">Slik brukes oversikten</h2>
+<ol>
+<li>Velg kilder etter spørsmålet du skal besvare: oppdrag og formelle føringer (A), strategi og retning (B), eksisterende arkitektur og kapabiliteter (C) eller erfaringer med digitalisering av samhandling (D).</li>
+<li>Gå til avsnittet som er oppgitt. Les ikke hele dokumentet hvis det er stort.</li>
+<li>Oppgi kilde med ID (eller kortnavn) og avsnitt i alle analyser. Oppdrag oppgis alltid med oppdrags-ID og/eller oppdragsnavn, for eksempel «TB2026-83 Ventetidsarbeid, deloppdrag 5 Mitt sykehusvalg».</li>
+</ol>
+<hr />
+<h2 id="a-oppdrag-og-formelle-fringer">A. Oppdrag og formelle føringer</h2>
+<p>Oppdrag oppgis alltid med oppdrags-ID og navn. Oppdrag til Helsedirektoratet har ID på formen <code>TB2026-nn</code> i tildelingsbrevet og de supplerende tildelingsbrevene. Oppdrag til Norsk helsenett (NHN) har ID på formen <code>ID: 2026-nn</code> i oppdragsdokumentet.</p>
+<h3 id="a1-sentralt-oppdrag-mitt-sykehusvalg">A1. Sentralt oppdrag: Mitt sykehusvalg</h3>
+<p>Mitt sykehusvalg er det sentrale oppdraget for digital henvisning. «Digital henvisning» er ett av delelementene som skal inngå i Helsedirektoratets gjennomføringsplan for tjenesten. Oppdraget har vokst fram slik:</p>
+<ol>
+<li><strong>TB2026-60 Ventetidsarbeid</strong> (tildelingsbrevet for 2026): Helsedirektoratet skal sikre at fritt sykehusvalg blir en reell mulighet for pasientene. Fristen var 1.5.2026.</li>
+<li>Helsedirektoratet svarte med blant annet <strong>delleveranse 3 «Videreutvikling av tjenesten Velg behandlingssted»</strong>. Leveransen finnes ikke i bakgrunnsmaterialet.</li>
+<li>Statsråden presenterte målbildet for Mitt sykehusvalg 19. juni 2026. Kilden oppgir bare dato, men brevet er datert 7. juli 2026. Målbildet finnes ikke i bakgrunnsmaterialet.</li>
+<li><strong>TB2026-83 Ventetidsarbeid, deloppdrag 5 «Mitt sykehusvalg»</strong> (supplerende tildelingsbrev nr. 4): Velg behandlingssted får det nye navnet Mitt sykehusvalg. Helsedirektoratet skal lage en gjennomføringsplan innen 1.10.2026, og alle delelementer skal være ferdige innen 1.1.2028.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Oppdrag (ID og navn)</th>
+<th>Kilde (ID / nivå)</th>
+<th>Innhold og relevans for digital henvisning</th>
+<th>Gå til</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>TB2026-60 Ventetidsarbeid – herunder indikatorutvikling, definisjoner og begreper</strong>, punkt 5 (fritt sykehusvalg)</td>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/2026-Helsedirektoratet-tildelingsbrev.pdf.md">Tildelingsbrev 2026 til Helsedirektoratet</a>, HOD. ANNET-009 / <code>formal_decision</code></td>
+<td>Opphavet til Mitt sykehusvalg. Pasientene skal kunne velge mellom offentlige sykehus og ideelle og private tilbydere som har avtale med det offentlige. Bedre informasjon på Helsenorge, bedre brukervennlighet og funksjonalitet og flere valgmuligheter skal prioriteres. Frist 1.5.2026. TB2026-83 viser til «delleveranse 3 Videreutvikling av tjenesten Velg behandlingssted». <em>Utledet:</em> Delleveransen svarer på punkt 5. Nummereringen er ulik, så koblingen står ikke eksplisitt i kilden.</td>
+<td>Oppdragstabellen for TB2026-60 under 3.13.3 (linje 1157); punkt 5 (linje 1169)</td>
+</tr>
+<tr>
+<td><strong>TB2026-83 Ventetidsarbeid, deloppdrag 5 «Mitt sykehusvalg»</strong></td>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/2026-Helsedirektoratet-supplerende-4.md">Supplerende tildelingsbrev nr. 4 for 2026</a>, HOD. ANNET-007 / <code>formal_decision</code></td>
+<td><strong>Det sentrale oppdraget.</strong> Tjenesten skal videreutvikles slik at retten til valg av behandlingssted blir reell og brukervennlig. Helsedirektoratet skal lage en detaljert gjennomføringsplan for målbildet (frist 1.10.2026). Planen skal minst ha disse delelementene: synliggjøring av avtalespesialister og ventetidene deres, predikerte ventetider, bedre søkefunksjonalitet, <strong>digital henvisning</strong>, nasjonal innføring av digital ombooking og nasjonal innføring av ny timeavtaleløsning. Alle delelementer skal være ferdige innen 1.1.2028. Helsedirektoratet leder arbeidet i samarbeid med NHN og involverer RHF-ene, fastleger, avtalespesialister og brukerrepresentanter. Informasjonskampanje innen 1.1.2027. Innledningen til TB2026-83 beskriver problemet: i dag må pasienten selv be sykehuset sende henvisningen videre til ønsket sykehus. Innledningen omtaler også «Rett på time» og digital endring av time.</td>
+<td>«5. Mitt sykehusvalg» (linje 289); delelementer (linje 297–303), «Digital henvisning» (linje 300); samarbeid (linje 309); «Nytt ventetidsmål» med Mitt sykehusvalg og «Rett på time» (linje 236–248)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="a2-relaterte-oppdrag-ikke-direkte-relevante-for-digital-henvisning">A2. Relaterte oppdrag (ikke direkte relevante for digital henvisning)</h3>
+<p>Oppdragene under gjelder henvisningspraksis, henvisningsrett, avslag på henvisninger og rammene for NHN. De gir kontekst og kan bli avhengigheter, men de er ikke oppdrag om digital henvisning.</p>
+<table>
+<thead>
+<tr>
+<th>Oppdrag (ID og navn)</th>
+<th>Kilde (ID / nivå)</th>
+<th>Innhold</th>
+<th>Gå til</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>TB2026-60 Ventetidsarbeid</strong>, delen «Arbeid med hensikt å understøtte gode henvisninger»</td>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/2026-Helsedirektoratet-tildelingsbrev.pdf.md">Tildelingsbrev 2026</a>. ANNET-009 / <code>formal_decision</code></td>
+<td>Helsedirektoratet skal lede et arbeid for bedre kvalitet på henvisninger og bedre samhandling mellom nivåene, blant annet for å redusere andelen unødvendige henvisninger. Oppdraget omfatter også et innsiktsarbeid om pasientflyt og henvisningspraksis. Arbeidet skal skje i tett samarbeid med RHF-ene, Legeforeningen, Norsk psykologforening og KS, og bruker- og pasientorganisasjoner skal tas med.</td>
+<td>Linje 1193</td>
+</tr>
+<tr>
+<td><strong>TB2026-60 Ventetidsarbeid</strong>, punkt 4 og delen «Begreper og definisjoner», videreført i <strong>TB2026-83 Ventetidsarbeid, deloppdrag 4 «Avslag på henvisninger – endringer i koder»</strong></td>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/2026-Helsedirektoratet-tildelingsbrev.pdf.md">Tildelingsbrev 2026</a> og <a href="../../Digital-Forstelinje/background/annet/markdown/2026-Helsedirektoratet-supplerende-4.md">supplerende tildelingsbrev nr. 4</a>. ANNET-009 og ANNET-007 / <code>formal_decision</code></td>
+<td>Statistikk over hvilken oppfølging pasienter får når henvisningen avvises, og et bedre begrep for avviste henvisninger. Deloppdrag 4 gjelder endringer i kode 5 i EPJ og i rapporteringen til NPR, slik at grunnlaget for avslaget og eventuell anbefalt oppfølging kommer fram. Målet er at årsaker til avslag kan hentes ut i løpet av 2027.</td>
+<td>ANNET-009 linje 1168 og 1181; ANNET-007 linje 285</td>
+</tr>
+<tr>
+<td><strong>TB2026-83 Ventetidsarbeid, deloppdrag 1 «Ny indikator for behandling»</strong> og <strong>deloppdrag 3 «TTT – utvide innholdet i Tid til tjenestestart (TTT)»</strong></td>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/2026-Helsedirektoratet-supplerende-4.md">Supplerende tildelingsbrev nr. 4</a>. ANNET-007 / <code>formal_decision</code></td>
+<td>Grunnlaget for delelementet predikerte ventetider i Mitt sykehusvalg («jf. oppdrag 3 og 1», linje 298). Den nye indikatoren skal blant annet bygge på tidspunktene «henvisning mottatt» og «henvisning vurdert». Frist 1.1.2028 for deloppdrag 1 og 1.1.2027 for deloppdrag 3.</td>
+<td>Linje 254 og 281</td>
+</tr>
+<tr>
+<td><strong>TB2026-24 Nasjonal prøveordning med henvisningsrett til BUP for helsesykepleiere</strong></td>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/2026-Helsedirektoratet-tildelingsbrev.pdf.md">Tildelingsbrev 2026</a> og <a href="../../Digital-Forstelinje/background/annet/markdown/2026-Helsedirektoratet-supplerende-4.md">supplerende tildelingsbrev nr. 4</a>. ANNET-009 og ANNET-007 / <code>formal_decision</code></td>
+<td>Helsesykepleiere i helsestasjons- og skolehelsetjenesten kan i dag ikke henvise til barne- og ungdomspsykiatrisk poliklinikk (BUP). Helsedirektoratet skal legge til rette for en nasjonal prøveordning med slik henvisningsrett. Supplerende tildelingsbrev nr. 4 knytter 5 mill. kroner på kap. 760, post 71 til prøveordningen.</td>
+<td>ANNET-009 linje 570; ANNET-007 linje 131</td>
+</tr>
+<tr>
+<td><strong>TB2026-16 Helhetlig vurdering av henvisnings- og rekvireringsrett for ulike grupper autorisert helsepersonell</strong></td>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/2026-Helsedirektoratet-tildelingsbrev.pdf.md">Tildelingsbrev 2026</a>. ANNET-009 / <code>formal_decision</code></td>
+<td>Tittelen gjelder henvisningsrett, men oppdragsteksten i Markdown-versjonen handler bare om forskrivningsrett for sykepleiere med master i avansert klinisk allmennsykepleie (AKS).</td>
+<td>Linje 494</td>
+</tr>
+<tr>
+<td><strong>TB2026-18 Utrede utvidelse av personellkretsen for poliklinikkforskriften med henvisning fra fysioterapeuter</strong></td>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/2026-Helsedirektoratet-tildelingsbrev.pdf.md">Tildelingsbrev 2026</a>. ANNET-009 / <code>formal_decision</code></td>
+<td>Helsedirektoratet skal utrede om henvisning fra fysioterapeut skal gi grunnlag for dekning av utgifter til poliklinisk undersøkelse og behandling i spesialisthelsetjenesten. Frist 31.12.2026.</td>
+<td>Linje 502</td>
+</tr>
+<tr>
+<td><strong>TB2026-14 Opptrappingsplan for psykisk helse</strong>, punkt 3 «En vei inn – felles psykisk helsemottak»</td>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/2026-Helsedirektoratet-tildelingsbrev.pdf.md">Tildelingsbrev 2026</a>. ANNET-009 / <code>formal_decision</code></td>
+<td>Helsedirektoratet skal kartlegge og vurdere modeller for samarbeid om inntaksvurdering, der fagpersoner fra kommunen og spesialisthelsetjenesten sammen vurderer henviste pasienter. «En vei inn» prøves ut i regjeringens «prosjekt X» ved Sykehuset i Vestfold og Sandefjord kommune.</td>
+<td>Linje 419; punkt 3 (linje 427)</td>
+</tr>
+<tr>
+<td><strong>ID: 2026-01 Digital samhandling</strong> og <strong>ID: 2026-05 Utvikling av Helsenorge</strong></td>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/2026-Norsk-helsenett-oppdragsdokument.md">Oppdragsdokument 2026 til Norsk helsenett</a>, HOD og Digitaliserings- og forvaltningsdepartementet. ANNET-017 / <code>formal_decision</code></td>
+<td>Mitt sykehusvalg skal videreutvikles i samarbeid mellom Helsedirektoratet og NHN (TB2026-83, deloppdrag 5), men oppdragsdokumentet nevner verken henvisning eller Mitt sykehusvalg. 2026-01 gjelder NHNs ansvar som nasjonal tjenesteleverandør og for infrastrukturen for samhandling, blant annet pasientens journaldokumenter. 2026-05 gjelder en KI-tjeneste på Helsenorge og bistand til digital førstelinje. Oppdragene gir rammer for NHNs rolle.</td>
+<td>Linje 71 og 142</td>
+</tr>
+</tbody>
+</table>
+<h2 id="b-politikk-strategi-og-veikart">B. Politikk, strategi og veikart</h2>
+<table>
+<thead>
+<tr>
+<th>Kilde</th>
+<th>ID / nivå</th>
+<th>Relevans for digital henvisning</th>
+<th>Gå til</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/Vedlegg 1 Helsenorge veikart.md">Helsenorge veikart (vedlegg 1)</a>, Produktstyret for Helsenorge</td>
+<td>ANNET-030 / <code>advisory</code></td>
+<td><strong>Den mest direkte kilden til innbyggerbehovene.</strong> Beskriver «Digital henvisning» som overordnet behov for 2026–2027. Problem: innbyggeren kan ikke få en henvisning som kan videreformidles digitalt, og noen henvisninger (for eksempel til kjeveortoped) går fortsatt på papir. Behov: henviser sender digital henvisning til innbygger, innbygger velger behandler eller behandlingssted, oversikt over alle henvisninger, og godkjent henvisning som «billett» til timebestilling og ventetider. Beskriver også nytteverdi. <em>Utledet:</em> Behovet tilsvarer delelementet «Digital henvisning» i Mitt sykehusvalg (TB2026-83, deloppdrag 5), selv om veikartet ikke nevner Mitt sykehusvalg. Behovene «Finne fram i helsetilbud» (oversikt over tilbud med ventetider) og «Velge time selv i spesialisthelsetjenesten» svarer til delelementene om ventetider og søk og om ombooking og timeavtaler.</td>
+<td>«Digital henvisning» (linje 1077, valg av behandlingssted linje 1085); veikarttabell (linje 1643); «Finne fram i helsetilbud» (linje 760); «Velge time selv i spesialisthelsetjenesten» (linje 1259); samarbeid før henvisning (linje 1033) og varsling ved henvisning (linje 710)</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/helsereformutvalget-nou202620260012000ddddocx.md">NOU 2026: 12 <em>Én helsetjeneste</em></a>, Helsereformutvalget</td>
+<td>ANNET-033 / <code>advisory</code></td>
+<td>Beskriver retten til valg av behandlingssted etter pasient- og brukerrettighetsloven § 2-4. Retten inntrer etter at henvisningen er vurdert, og behandlingsstedene skal oppdatere ventetidene på Helsenorge. Nevner Mitt sykehusvalg, og at godkjenningsordningen i fritt behandlingsvalg ble avviklet fra 1.1.2023. Beskriver også utfordringsbildet for pasientflyt og henvisninger. Anbefaler felles vurdering av henvisninger og henvendelser om psykisk helsehjelp mellom kommune og spesialisthelsetjeneste. Henvisninger i nærhelsetjenestene. Lovforslag om henvisning fra kommunal helse- og omsorgstjeneste og sosialtjeneste.</td>
+<td>Boks 3.1 (linje 1075, Mitt sykehusvalg linje 1081); 32.15 (linje 10847); 8.2 (linje 3505); 21.6 (linje 8189); 31.5 (linje 9964); § 13-4 (linje 12466). <strong>Svært stort dokument.</strong></td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/stm202320240009000ddddocx.md">Meld. St. 9 (2023–2024) <em>Nasjonal helse- og samhandlingsplan – Vår felles helsetjeneste</em></a>, HOD</td>
+<td>ANNET-023 / <code>descriptive</code></td>
+<td>Politisk retning for samhandling. Status på henvisning via Helsenorge. Eksempler på felles henvisningsmottak og retningslinjer mellom sykehus, avtalespesialister og fastleger. EPUB-versjonen (ANNET-024) er en dublett.</td>
+<td>Søk «henvisning» (linje 582, 923, 1050, 2719)</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/stm202520260011000ddddocx.md">Meld. St. 11 (2025–2026) <em>Helsepersonellplan 2040</em></a>, HOD</td>
+<td>ANNET-026 / <code>descriptive</code></td>
+<td>Henvisningsrett for flere profesjoner (oppgavedeling) og avtalespesialisters vurdering av henvisninger.</td>
+<td>6.9 Henvisningsrett (linje 2258)</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/Nasjonal e-helsestrategi versjon 1.0-2025.md">Nasjonal e-helsestrategi</a>, Helsedirektoratet</td>
+<td>ANNET-029 / <code>advisory</code></td>
+<td>Overordnede mål for digitalisering og samhandling som målanalysen skal knyttes til. Brukes av analyseskillene. Nevner ikke henvisning eksplisitt.</td>
+<td>Hovedmål og innsatsområder</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/annet/markdown/Veikart for nasjonal e-helsestrategi Q3 20261.md">Veikart for nasjonal e-helsestrategi Q3 2026</a> og <a href="../../Digital-Forstelinje/background/annet/markdown/Tiltak-leveranser-veikartliste-e-helsestrategien.md">tiltak- og leveranseliste</a>, Helsedirektoratet</td>
+<td>ANNET-028, ANNET-027 / <code>descriptive</code></td>
+<td>Pågående tiltak og leveranser som digital henvisning må sees i sammenheng med, for eksempel lavterskeltilbud uten henvisning.</td>
+<td>Søk «henvisning»</td>
+</tr>
+</tbody>
+</table>
+<h2 id="c-arkitektur-samhandlingslsninger-og-kapabiliteter">C. Arkitektur, samhandlingsløsninger og kapabiliteter</h2>
+<table>
+<thead>
+<tr>
+<th>Kilde</th>
+<th>ID / nivå</th>
+<th>Relevans for digital henvisning</th>
+<th>Gå til</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/samhandling/markdown/Referansearkitektur for meldings- og dokumentutveksling.md">Referansearkitektur for meldings- og dokumentutveksling</a>, Direktoratet for e-helse (HITR 1213:2018)</td>
+<td>ingen metadata</td>
+<td>Dagens henvisning er en <strong>basismelding</strong> i meldingsutvekslingen, sammen med epikrise, rekvisisjon og svarrapport og PLO. Beskriver forskriftskrav, meldingstyper, versjonering og kvitteringer. Er grunnlaget for nullalternativet.</td>
+<td>«fire hovedgrupper» (linje 365); søk «henvisning»</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/samhandling/markdown/Målarkitektur for dokumentdeling.md">Målarkitektur for dokumentdeling</a>, Direktoratet for e-helse</td>
+<td>ingen metadata</td>
+<td>Tiltak for <strong>oppslag i henvisninger</strong>, epikriser og svarrapporter på tvers av behandlingssteder via Kjernejournal. Inneholder også en regel om at henvisning skal slettes etter ett år.</td>
+<td>«Tiltak – Etablere løsning for oppslag i henvisninger …» (linje 193)</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/samhandling/markdown/Referansearkitektur for dokumentdeling.md">Referansearkitektur for dokumentdeling</a>, Direktoratet for e-helse</td>
+<td>ingen metadata</td>
+<td>Mønstre for deling av dokumenter (XDS og liknende) som alternativ eller supplement til meldingsbasert henvisning.</td>
+<td>Søk «henvisning»</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/samhandling/markdown/Målarkitektur for datadeling i helse- og omsorgssektoren.md">Målarkitektur</a> og <a href="../../Digital-Forstelinje/background/samhandling/markdown/Referansearkitektur for datadeling.md">referansearkitektur</a> for datadeling, og <a href="../../Digital-Forstelinje/background/samhandling/markdown/Anbefaling om bruk av HL7 FHIR for datadeling.md">Anbefaling om bruk av HL7 FHIR for datadeling</a>, Direktoratet for e-helse</td>
+<td>ingen metadata</td>
+<td>API- og FHIR-baserte mønstre for en strukturert henvisning med status og hendelser, og for tilgang for innbygger og tredjepart.</td>
+<td>Arkitekturprinsipper og mønstre</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/samhandling/markdown/V3.1 E-helsekapabiliteter Én innbygger - én journal.md">V3.1 E-helsekapabiliteter – <em>Én innbygger – én journal</em></a>, 2015</td>
+<td>ingen metadata</td>
+<td><strong>Etablerte kapabilitetsbeskrivelser:</strong> EH2.1.1 Henvise, EH2.1.2 Samlet oversikt over sendte henvisninger og søknader, EH2.1.3 Vurdering og prioritering av henvisninger og søknader. Beskriver også oppgave- og ansvarsoverføring og prioritering som virksomhetskapabiliteter. Merk at dokumentet viser til godkjenningsordningen i fritt behandlingsvalg, som ble avviklet fra 1.1.2023 [ANNET-033, Boks 3.1]. <em>Utledet:</em> For Mitt sykehusvalg er EH2.1.1.3 Støtte til valg av tjenesteyter og EH2.1.5 Samlet oversikt over pasientrettigheter og valgmuligheter særlig relevante.</td>
+<td>E-helsekapabilitet 2 (linje 1726); EH2.1.1 til EH2.1.3 (linje 1753 til 1814); EH2.1.1.3 (linje 1767); EH2.1.5 (linje 1881)</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/akson/markdown/Bilag G2 Helhetlig samhandling.md">Akson Bilag G2 <em>Helhetlig samhandling</em></a>, mars 2020</td>
+<td>ingen metadata</td>
+<td>Detaljerte brukstilfeller: sende henvisning og få bekreftelse eller avslag (U12), purre på eller oppdatere henvisning (U50), henvise til radiologi (U32), informasjonstjeneste «Henvisning, epikrise m.m.» (IT06), og arbeidspakke for reviderte basismeldinger (henvisning, bestilling og svar). Historisk, men et godt grunnlag for prosess- og informasjonsmodeller.</td>
+<td>3.2.3 Henvisning (linje 988, U12 linje 990, U50 linje 994); IT06 (linje 3745); Arbeidspakke 10 (linje 8045). <strong>Svært stort dokument.</strong></td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/akson/markdown/Vedlegg O Funksjonelle standarder og tekniske krav til journalløsningene for aktører i helse- og omsorgssektoren.md">Akson Vedlegg O <em>Funksjonelle standarder og tekniske krav</em></a></td>
+<td>ingen metadata</td>
+<td>Informasjonstjenester for å «anmode om eller bestille tjenester eller ytelser, med svar». Gir en kategorisering henvisning kan plasseres i.</td>
+<td>Søk «bestille» og «henvisning»</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/samhandling/markdown/Vedlegg 4A Sak 42-26 Behov for samhandlingskomponenter i tannhelsetjenesten.md">Behov for samhandlingskomponenter i tannhelsetjenesten (Vedlegg 4A, sak 42-26)</a>, DigiDOT</td>
+<td>SAMHANDLING-004 / <code>advisory</code></td>
+<td>Behov for <strong>nøytral henvisning</strong> til et «henvisningshotell» der henvisningen ligger til pasienten har valgt spesialist. Juridiske utfordringer ved henvisning til private tannhelsespesialister.</td>
+<td>Tabell, «Henvisning og epikrise» (linje 145); «Nøytral henvisning» (linje 179)</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/samhandling/markdown/Norm for informasjonssikkerhet og personvern i helse- og omsorgssektoren versjon 7.0.md">Norm for informasjonssikkerhet og personvern, versjon 7.0</a>, Helsedirektoratet</td>
+<td>ingen metadata</td>
+<td>Rammer for tilgang, deling og innbyggerens rolle i en digital henvisningsflyt.</td>
+<td>Krav til tilgangsstyring og utlevering</td>
+</tr>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/samhandling/markdown/rammeverk-digital-samhandling.md">Rammeverk for digital samhandling</a></td>
+<td>ingen metadata</td>
+<td>Nasjonalt rammeverk for interoperabilitet (EIF og NIF). Brukes til å vurdere samhandlingsnivåer.</td>
+<td>Hele dokumentet (kort)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="d-innspill-erfaringer-med-digitalisering-av-samhandling">D. Innspill: erfaringer med digitalisering av samhandling</h2>
+<p>Innsiktsrapporter og høringsinnspill er ellers utelatt. Legeforeningens innspill er tatt med fordi det gir konkrete erfaringer fra digitalisering av henvisning og annen samhandling.</p>
+<table>
+<thead>
+<tr>
+<th>Kilde</th>
+<th>ID / nivå</th>
+<th>Relevans for digital henvisning</th>
+<th>Gå til</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../Digital-Forstelinje/background/helsereform-august/markdown/4-helsepersonell/2026-05-Legeforeningen-Vedlegg-3.-Samhandling-i-helsetjenesten.md">Legeforeningens innspill til Helsereformutvalget, vedlegg 3 <em>Samhandling i helsetjenesten</em></a>, april 2026</td>
+<td>ingen metadata</td>
+<td>Erfaringer fra nasjonale digitaliseringsprosjekter. Elektronisk sending av henvisninger og epikriser var i stor grad «strøm-på-papir-prosjekter» som i liten grad krevde endringer i lovverk, ansvarsforhold eller arbeidsprosesser. Innføringen har likevel gitt betydelige tidsbesparelser og er i utstrakt bruk. Henvisninger, dialogmeldinger og epikriser sendes aktivt til en konkret mottaker, mens pasientens legemiddelliste (PLL) og digitalt helsekort for gravide trenger synkronisert visning. Digitale samhandlingsløsninger feiler ifølge innspillet ikke først og fremst teknisk, men fordi de ikke er tilpasset den praktiske samhandlingen. Kliniske leger må derfor være med gjennom hele utviklingen. Innspillet peker også på kostnadskonflikter og på at alle parter må være klare samtidig. Rammeverket for samhandling har seks komponenter (praktisk, språklig, medisinskfaglig, økonomisk, juridisk og teknisk) og kan brukes til å vurdere alternativer. Innspillet nevner også usikkerhet om hvor pasienten skal henvises som et samhandlingsproblem.</td>
+<td>6 «Digitalisering og e-helse» (linje 233); «Erfaring fra utvalgte nasjonale digitaliseringsprosjekter» (linje 245, om henvisning linje 247 og 261); 5 «Rammeverk for samhandling i helsetjenesten» (linje 88, komponentene linje 126); usikkerhet om hvor pasienten skal henvises (linje 60)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hull-i-kildegrunnlaget">Hull i kildegrunnlaget</h2>
+<p>Bakgrunnsmaterialet mangler noen kilder som trolig er viktige for en utredning av digital henvisning. Vurder å legge dem til i <code>Digital-Forstelinje/background/</code> (med metadata) eller hente dem ved behov.</p>
+<p><strong>Mitt sykehusvalg:</strong></p>
+<ul>
+<li>Målbildet for Mitt sykehusvalg, som statsråden presenterte 19. juni 2026 [ANNET-007, «5. Mitt sykehusvalg»].</li>
+<li>Helsedirektoratets gjennomføringsplan for Mitt sykehusvalg (TB2026-83 Ventetidsarbeid, deloppdrag 5, frist 1.10.2026).</li>
+<li>Helsedirektoratets svar på TB2026-60 Ventetidsarbeid, særlig delleveranse 3 «Videreutvikling av tjenesten Velg behandlingssted».</li>
+<li>Eventuelle oppdrag til NHN om Mitt sykehusvalg. Oppdragsdokumentet i bakgrunnen (ANNET-017) nevner det ikke.</li>
+<li>Styringskravet for 2026 til de regionale helseforetakene om at pasienter skal kunne velge mellom offentlige sykehus og ideelle og private tilbydere med avtale [ANNET-033, 32.15].</li>
+<li>Veilederen for fastsetting av forventede ventetider på «Velg behandlingssted» [ANNET-033, 32.15].</li>
+<li>Lovgrunnlaget for retten til valg av behandlingssted, pasient- og brukerrettighetsloven § 2-4 [ANNET-033, Boks 3.1].</li>
+</ul>
+<p><strong>Henvisningen som melding og informasjon:</strong></p>
+<ul>
+<li>Gjeldende standard for henvisningsmeldingen (basismelding henvisning) og Helsedirektoratets reguleringsplan eller standardiseringsforskrift for meldingstyper.</li>
+<li>Relevante FHIR-profiler eller internasjonale mønstre for henvisning (for eksempel HL7 FHIR <code>ServiceRequest</code> og <code>Task</code>).</li>
+</ul>
+<p>Kilder om henvisningspraksis, som Riksrevisjonens undersøkelse av henvisningspraksis og de nasjonale prioriteringsveilederne, er bevisst ikke tatt med. De gjelder de relaterte oppdragene i A2 og er ikke direkte relevante for digital henvisning.</p>
+<h2 id="lokalt-arkiv-for-henvisningspraksis-og-prioritering">Lokalt arkiv for henvisningspraksis og prioritering</h2>
+<p>Disse kildene er lagret separat som bakgrunn for de relaterte oppdragene i A2, uten å inngå i det kuraterte utvalget over.</p>
+<table>
+<thead>
+<tr>
+<th>Kilde</th>
+<th>Lokale filer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.helsedirektoratet.no/veiledere/prioriteringsveiledere">Prioriteringsveiledere i spesialisthelsetjenesten</a></td>
+<td><a href="../background/prioriteringsveiledere/input/">PDF-er og sidefiler for de 33 fagområdene</a></td>
+</tr>
+<tr>
+<td><a href="https://www.helsedirektoratet.no/veiledere/henvisningsveileder">Henvisningsveileder</a></td>
+<td><a href="../background/henvisningsveiledere/input/henvisningsveileder.pdf">PDF med alle kapitler</a> og <a href="../background/henvisningsveiledere/input/henvisningsveileder.metadata.md">sidefil</a></td>
+</tr>
+</tbody>
+</table>
+<p>PDF-ene er Helsedirektoratets egne eksporter av publiserte veiledere, ikke høringsutkast. Ved siden av hver PDF ligger en <code>.metadata.md</code>-sidefil med samme grunnnavn, som bare inneholder metadata i YAML. Sidefilene følger <a href="../../Digital-Forstelinje/.llm/data/metadata-schema.stamme.yaml">metadatastammen</a> og <a href="../../Digital-Forstelinje/.llm/data/metadata-schema.df.yaml">DF-profilen</a>. Veilederne er ikke konvertert til Markdown.</p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Sist oppdatert">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-datetime" title="17. desember 2026 13:18:46 UTC">17. desember 2026 13:18:46</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Tilbake til toppen
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": ".", "features": ["content.code.annotate", "content.tooltips", "navigation.top", "navigation.tracking", "search.highlight", "search.share", "search.suggest", "toc.follow"], "search": "assets/javascripts/workers/search.973d3a69.min.js", "tags": null, "translations": {"clipboard.copied": "Kopiert til utklippstavlen", "clipboard.copy": "Kopier til utklippstavlen", "search.result.more.one": "1 til p\u00e5 denne siden", "search.result.more.other": "# flere p\u00e5 denne siden", "search.result.none": "Ingen treff", "search.result.one": "1 treff", "search.result.other": "# treff", "search.result.placeholder": "Skriv s\u00f8keord", "search.result.term.missing": "Mangler", "select.version": "Velg versjon"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.f55a23d4.min.js"></script>
+      
+    
+  </body>
+</html>

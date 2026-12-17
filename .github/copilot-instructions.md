@@ -30,6 +30,10 @@ Repoene må ligge i **samme overordnede mappe** (lokalt `C:\Git`). Alle stier i 
 
 Hvis en sti utenfor dette repoet ikke finnes: stopp og si fra at repoet må klones ved siden av `digital-henvisning`. Ikke gjett innholdet.
 
+## Lokale kommandoer
+
+På Windows skal Copilot bruke `py` i stedet for `python` til lokale Python-kommandoer, for eksempel `py -m mkdocs build`.
+
 ## Regler for bruk av bakgrunnskildene
 
 1. **Les `docs/kilder.md` først**, og gå deretter til de konkrete dokumentene og avsnittene som er relevante for oppgaven.

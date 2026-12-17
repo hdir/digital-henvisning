@@ -8,7 +8,7 @@ Arkitekturskisser for området digital henvisning. Fokuset er å få oversikt ov
 
 > Innholdet er under arbeid og ikke noe som publiseres her er å regne som normativt.  
 
-![verdikjede-henvisning](strategi/value-chain.drawio)
+<!--![verdikjede-henvisning](strategi/value-chain.drawio)-->
 
 Planen er å vise:  
 

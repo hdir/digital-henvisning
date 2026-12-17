@@ -6,6 +6,7 @@ use_directory_urls: false
 
 nav:
   - Forside: index.html
+  - Målbilde for digital henvisning: motivation/digital-henvisning.md
   - Kildeoversikt: kilder.md
 
 theme:

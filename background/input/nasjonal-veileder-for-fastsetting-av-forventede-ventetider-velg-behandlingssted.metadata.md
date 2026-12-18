@@ -2,6 +2,8 @@
 id: VBS-004
 type: guidance
 title: 'Nasjonal veileder for fastsetting av forventede ventetider til informasjonstjenesten Velg behandlingssted'
+identifier:
+- IS-1200
 abstract: 'Nasjonal veileder for hvordan behandlingsstedene skal fastsette og rapportere forventede ventetider til informasjonstjenesten Velg behandlingssted.'
 subject:
 - rett til valg av behandlingssted
